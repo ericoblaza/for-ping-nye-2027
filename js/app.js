@@ -273,7 +273,6 @@ document.getElementById("nextMonth").addEventListener("click", () => {
   }
   goMonth(monthIndex + 1);
 });
-document.getElementById("prevMonth").addEventListener("click", () => goMonth(monthIndex - 1));
 document.getElementById("finaleBtn").addEventListener("click", () => {
   burstShow(14);
   showScene("finale");
