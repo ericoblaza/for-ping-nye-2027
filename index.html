@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#12081f" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>For Ping ♥ Happy New Year 2027</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;600;700&family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <canvas id="fireworks" aria-hidden="true"></canvas>
+
+    <main class="phone">
+      <section class="scene is-active" id="scene-seal" data-scene="seal">
+        <p class="pixel-kicker">New Year Edition · 2027</p>
+        <div class="capsule" aria-hidden="true">
+          <div class="capsule-lid"></div>
+          <div class="capsule-body">
+            <span class="capsule-heart">♥</span>
+          </div>
+        </div>
+        <h1 class="pixel-title">For Ping</h1>
+        <p class="soft-line">A little capsule of our 2026,<br />sealed until you open it.</p>
+        <button class="open-btn" id="openBtn" type="button">Open me ♥</button>
+        <p class="hint">tap the heart</p>
+      </section>
+
+      <section class="scene" id="scene-sky" data-scene="sky">
+        <p class="pixel-kicker">Midnight · January 1</p>
+        <h2 class="pixel-title glow">Happy New Year,<br />Baby</h2>
+        <p class="soft-line">Set off the sky. Our year is waiting in the sparks.</p>
+        <button class="open-btn" id="burstBtn" type="button">Light the fireworks ♥</button>
+        <p class="hint">tap anywhere on the sky too</p>
+      </section>
+
+      <section class="scene" id="scene-memories" data-scene="memories">
+        <p class="pixel-kicker">January — December 2026</p>
+        <h2 class="script-title">Our year,<br />month by month</h2>
+        <div class="polaroid-stage" id="polaroidStage">
+          <article class="polaroid" id="polaroid">
+            <div class="polaroid-photo" id="photoFrame">
+              <img id="monthPhoto" alt="" />
+              <div class="photo-fallback" id="photoFallback">♥</div>
+            </div>
+            <p class="polaroid-month" id="monthName">January</p>
+            <p class="polaroid-caption" id="monthCaption">A new year, still us.</p>
+          </article>
+        </div>
+        <div class="month-dots" id="monthDots" aria-hidden="true"></div>
+        <div class="memory-nav">
+          <button class="ghost-btn" id="prevMonth" type="button">Back</button>
+          <p class="month-count" id="monthCount">1 / 12</p>
+          <button class="open-btn small" id="nextMonth" type="button">Next ♥</button>
+        </div>
+        <p class="hint">swipe the photo</p>
+      </section>
+
+      <section class="scene" id="scene-letter" data-scene="letter">
+        <p class="pixel-kicker">A letter, just for you</p>
+        <button class="envelope" id="envelopeBtn" type="button" aria-label="Open the letter">
+          <span class="envelope-flap"></span>
+          <span class="envelope-heart">♥</span>
+          <span class="envelope-label">Open the letter</span>
+        </button>
+        <article class="letter" id="letter" hidden>
+          <p class="letter-to">Happy New Year, Baby! ❤️</p>
+          <p>Another year na pud, and I'm really happy nga ikaw gihapon akong kauban. Thank you for staying, for understanding me, and for loving me even on days nga dili ko easy sabton.</p>
+          <p>I know naa tay times nga mag-away or dili magkasinabot, but I hope we never get tired of fixing things and choosing each other.</p>
+          <p>This year, I just want more moments with you. More dates, more kanta-kanta, more laag, more laughter, and even those simple days nga mag-uban ra ta sa inyo house.</p>
+          <p>I hope ma-achieve nato atong mga goals, and I hope I get to see you grow and become everything you've always wanted to be.</p>
+          <p>Amping always, baby. I hope this year brings you more happiness because you deserve it.</p>
+          <p>I love you, baby. Here's to more years together. ❤️</p>
+          <p class="letter-sign">Always yours,<br />— me</p>
+          <button class="open-btn" id="finaleBtn" type="button">One last surprise ♥</button>
+        </article>
+      </section>
+
+      <section class="scene" id="scene-finale" data-scene="finale">
+        <p class="pixel-kicker">2026 → 2027</p>
+        <div class="finale-heart" aria-hidden="true">♥</div>
+        <h2 class="pixel-title glow">I love you,<br />Ping</h2>
+        <p class="soft-line">Here's to more years together.</p>
+        <button class="ghost-btn" id="replayBtn" type="button">Open again</button>
+      </section>
+    </main>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>

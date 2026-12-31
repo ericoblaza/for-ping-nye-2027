@@ -1,0 +1,1 @@
+window.CAPSULE_SHARE_URL = "http://192.168.0.206:8765/";
