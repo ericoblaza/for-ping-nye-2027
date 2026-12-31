@@ -18,6 +18,8 @@
   <body>
     <canvas id="sky" aria-hidden="true"></canvas>
     <canvas id="fireworks" aria-hidden="true"></canvas>
+    <audio id="ourSong" src="assets/our-song.mp3" preload="auto" loop playsinline></audio>
+    <button class="song-toggle" id="songToggle" type="button" hidden aria-label="Pause our song">♪</button>
 
     <main class="phone">
       <section class="scene is-active" id="scene-seal" data-scene="seal">
@@ -31,7 +33,7 @@
         <h1 class="pixel-title">For Ping</h1>
         <p class="soft-line">A little capsule of our 2026,<br />sealed until you open it.</p>
         <button class="open-btn" id="openBtn" type="button">Open me ♥</button>
-        <p class="hint">tap the heart</p>
+        <p class="hint">tap the heart · our song will play</p>
       </section>
 
       <section class="scene" id="scene-sky" data-scene="sky">

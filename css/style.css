@@ -417,6 +417,26 @@ body {
   }
 }
 
+.song-toggle {
+  position: fixed;
+  right: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom));
+  z-index: 5;
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 107, 157, 0.92);
+  color: white;
+  font-size: 22px;
+  box-shadow: 0 8px 20px rgba(8, 2, 18, 0.35);
+  cursor: pointer;
+}
+
+.song-toggle[aria-label="Play our song"] {
+  opacity: 0.7;
+}
+
 @media (min-width: 720px) {
   body {
     background:

@@ -210,7 +210,36 @@ function buildDots() {
   monthDots.innerHTML = MONTHS.map(() => "<span></span>").join("");
 }
 
+const ourSong = document.getElementById("ourSong");
+const songToggle = document.getElementById("songToggle");
+
+async function startSong() {
+  if (!ourSong) return;
+  try {
+    ourSong.volume = 0.85;
+    await ourSong.play();
+    songToggle.hidden = false;
+    songToggle.textContent = "♪";
+    songToggle.setAttribute("aria-label", "Pause our song");
+  } catch (error) {
+    songToggle.hidden = false;
+    songToggle.textContent = "♪";
+    songToggle.setAttribute("aria-label", "Play our song");
+  }
+}
+
+function toggleSong() {
+  if (ourSong.paused) {
+    startSong();
+    return;
+  }
+  ourSong.pause();
+  songToggle.textContent = "♪";
+  songToggle.setAttribute("aria-label", "Play our song");
+}
+
 function openCapsule() {
+  startSong();
   burstShow(10);
   showScene("sky");
 }
@@ -226,9 +255,13 @@ function resetExperience() {
   letter.hidden = true;
   renderMonth();
   showScene("seal");
+  if (!ourSong.paused) {
+    ourSong.currentTime = 0;
+  }
 }
 
 document.getElementById("openBtn").addEventListener("click", openCapsule);
+songToggle.addEventListener("click", toggleSong);
 document.getElementById("burstBtn").addEventListener("click", () => {
   burstShow(12);
   setTimeout(() => showScene("memories"), 900);
