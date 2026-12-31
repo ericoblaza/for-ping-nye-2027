@@ -1,16 +1,16 @@
 const MONTHS = [
-  { name: "January", file: "01-january", caption: "Cafe date, and a kiss on the cheek." },
-  { name: "February", file: "02-february", caption: "Foggy air, and you close to me." },
-  { name: "March", file: "03-march", caption: "Piggyback smiles, just us." },
-  { name: "April", file: "04-april", caption: "Photobooth laughs on the train." },
-  { name: "May", file: "05-may", caption: "A kiss in the middle of the game." },
-  { name: "June", file: "06-june", caption: "City walks, still holding on." },
-  { name: "July", file: "07-july", caption: "Night hug, looking only at you." },
-  { name: "August", file: "08-august", caption: "Canyoneering, hand in hand." },
-  { name: "September", file: "09-september", caption: "Mountain air and your smile." },
-  { name: "October", file: "10-october", caption: "Dinner date, cheek kiss included." },
-  { name: "November", file: "11-november", caption: "Elevator selfies, still laughing." },
-  { name: "December", file: "12-december", caption: "City lights, ending the year with you." },
+  { name: "January", file: "01-january", caption: "kyot kayka aping diri baby" },
+  { name: "February", file: "02-february", caption: "katugnaw ani HAHAHAH pero naka mais" },
+  { name: "March", file: "03-march", caption: "dili naka bug-at diri :<<<." },
+  { name: "April", file: "04-april", caption: "murag mga correct hahahaha" },
+  { name: "May", file: "05-may", caption: "na adik natag pikol ani" },
+  { name: "June", file: "06-june", caption: "awieee HAHAHAHAH" },
+  { name: "July", file: "07-july", caption: "SIGE MAN KAG PA CUTE NAKO" },
+  { name: "August", file: "08-august", caption: "ISAW IS THE BEST!!!" },
+  { name: "September", file: "09-september", caption: "so gwapa man ako baby oiii" },
+  { name: "October", file: "10-october", caption: "sige rako kiss nimo :3" },
+  { name: "November", file: "11-november", caption: "si school boy ug si chef" },
+  { name: "December", file: "12-december", caption: "It's a damn cold nighttt hahahah nahimo kong videographer ani " },
 ];
 
 const EXTENSIONS = ["jpg", "jpeg", "png", "webp", "JPG", "JPEG", "PNG", "WEBP"];
