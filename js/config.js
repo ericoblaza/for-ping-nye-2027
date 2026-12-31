@@ -1,1 +1,1 @@
-window.CAPSULE_SHARE_URL = "http://192.168.0.206:8765/";
+window.CAPSULE_SHARE_URL = "https://ericoblaza.github.io/for-ping-nye-2027/";
